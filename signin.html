@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In | CareBridge Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="auth-page">
+      <aside class="auth-side">
+        <a href="signup.html" class="logo"
+          ><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+            <rect width="40" height="40" rx="11" fill="#f5b83d" />
+            <path d="M17 9h6v8h8v6h-8v8h-6v-8H9v-6h8z" fill="#0b3b4a" />
+          </svg>
+          CareBridge</a
+        >
+        <div>
+          <h2>Welcome back.</h2>
+          <p>Sign in to see your appointments and book your next visit.</p>
+          <ul>
+            <li>Secure patient portal</li>
+            <li>Easy appointment booking</li>
+            <li>Care from trusted doctors</li>
+          </ul>
+        </div>
+        <small>&copy; 2026 CareBridge Hospital</small>
+      </aside>
+
+      <main class="auth-main">
+        <div class="auth-card">
+          <h1>Sign in</h1>
+          <p class="sub">Enter your details to continue.</p>
+
+          <div id="formMessage" class="message hidden"></div>
+
+          <form id="signinForm" novalidate>
+            <div class="form-group">
+              <label for="email">Email address</label>
+              <input type="email" id="email" placeholder="you@example.com" autocomplete="off">
+              <small class="error" id="emailError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="password">Password</label>
+              <div class="input-wrap">
+                <input type="password" id="password" placeholder="At least 8 characters" autocomplete="new-password">
+                <button type="button" class="toggle-pass" id="togglePassword">
+                  Show
+                </button>
+              </div>
+              <small class="error" id="passwordError"></small>
+            </div>
+
+            <button type="submit" class="btn btn-block" id="signinBtn">
+              Sign in
+            </button>
+          </form>
+
+          <p class="auth-switch">
+            New here? <a href="signup.html">Create an account</a>
+          </p>
+        </div>
+      </main>
+    </div>
+    <script src="signin.js"></script>
+  </body>
+</html>

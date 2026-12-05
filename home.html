@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CareBridge Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a href="#home" class="logo"
+        ><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="11" fill="#f5b83d" />
+          <path d="M17 9h6v8h8v6h-8v8h-6v-8H9v-6h8z" fill="#0b3b4a" />
+        </svg>
+        CareBridge</a
+      >
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        &#9776;
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#appointment">Appointment</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-user">
+        <div class="avatar" id="userAvatar">U</div>
+        <span id="userName">Patient</span>
+        <button class="btn btn-outline" id="logoutBtn">Log out</button>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div>
+        <span class="badge">Open 24 hours, every day</span>
+        <h1>Care that feels like family.</h1>
+        <p>
+          Hello, <strong id="welcomeName">there</strong>. Book a doctor, visit a
+          specialist or reach our emergency team, all in one place.
+        </p>
+        <div class="hero-btns">
+          <a href="#appointment" class="btn">Book appointment</a>
+          <a href="#services" class="btn btn-outline">Our services</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg
+          viewBox="0 0 420 420"
+          width="420"
+          role="img"
+          aria-label="Medical cross with heartbeat line"
+        >
+          <circle cx="210" cy="210" r="190" fill="#e6f4f1" />
+          <circle cx="210" cy="210" r="140" fill="#fff" />
+          <rect
+            x="180"
+            y="110"
+            width="60"
+            height="200"
+            rx="16"
+            fill="#12877f"
+          />
+          <rect
+            x="110"
+            y="180"
+            width="200"
+            height="60"
+            rx="16"
+            fill="#12877f"
+          />
+          <polyline
+            points="30,330 120,330 150,290 180,360 215,250 250,330 390,330"
+            fill="none"
+            stroke="#f5b83d"
+            stroke-width="9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <circle cx="350" cy="80" r="14" fill="#f5b83d" />
+          <circle cx="70" cy="120" r="9" fill="#0b3b4a" />
+        </svg>
+        <div class="float-card one">&#128657; Emergency: 24/7</div>
+        <div class="float-card two">&#11088; 4.9 patient rating</div>
+      </div>
+    </section>
+
+    <div class="stats">
+      <div>
+        <h3>25+</h3>
+        <p>Years of service</p>
+      </div>
+      <div>
+        <h3>120</h3>
+        <p>Expert doctors</p>
+      </div>
+      <div>
+        <h3>40k</h3>
+        <p>Happy patients</p>
+      </div>
+      <div>
+        <h3>15</h3>
+        <p>Departments</p>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="section-title">
+        <h2>Our services</h2>
+        <p>Complete care under one roof, from check-ups to surgery.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">&#10084;&#65039;</div>
+          <h3>Cardiology</h3>
+          <p>Heart tests, monitoring and treatment from specialists.</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#128118;</div>
+          <h3>Pediatrics</h3>
+          <p>Gentle care for babies, children and teenagers.</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#129460;</div>
+          <h3>Dental care</h3>
+          <p>Cleaning, fillings and braces for every age.</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#129516;</div>
+          <h3>Laboratory</h3>
+          <p>Fast, accurate blood tests and scans with online results.</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#129657;</div>
+          <h3>Maternity</h3>
+          <p>Antenatal care, safe delivery and mother support.</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#128657;</div>
+          <h3>Emergency</h3>
+          <p>A trained team and ambulance ready day and night.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="doctors" style="background: #fff">
+      <div class="section-title">
+        <h2>Meet our doctors</h2>
+        <p>Experienced people who take time to listen.</p>
+      </div>
+      <div class="grid">
+        <div class="card doctor">
+          <svg viewBox="0 0 110 110">
+            <circle cx="55" cy="55" r="55" fill="#e6f4f1" />
+            <circle cx="55" cy="42" r="18" fill="#12877f" />
+            <path d="M20 100c4-24 20-34 35-34s31 10 35 34z" fill="#12877f" />
+          </svg>
+          <h3>Dr. Amina Bello</h3>
+          <span>Cardiologist</span>
+        </div>
+        <div class="card doctor">
+          <svg viewBox="0 0 110 110">
+            <circle cx="55" cy="55" r="55" fill="#fdf0d2" />
+            <circle cx="55" cy="42" r="18" fill="#0b3b4a" />
+            <path d="M20 100c4-24 20-34 35-34s31 10 35 34z" fill="#0b3b4a" />
+          </svg>
+          <h3>Dr. Chidi Eze</h3>
+          <span>Pediatrician</span>
+        </div>
+        <div class="card doctor">
+          <svg viewBox="0 0 110 110">
+            <circle cx="55" cy="55" r="55" fill="#e6f4f1" />
+            <circle cx="55" cy="42" r="18" fill="#f5b83d" />
+            <path d="M20 100c4-24 20-34 35-34s31 10 35 34z" fill="#f5b83d" />
+          </svg>
+          <h3>Dr. Funke Adeyemi</h3>
+          <span>Obstetrician</span>
+        </div>
+        <div class="card doctor">
+          <svg viewBox="0 0 110 110">
+            <circle cx="55" cy="55" r="55" fill="#fdf0d2" />
+            <circle cx="55" cy="42" r="18" fill="#0c6760" />
+            <path d="M20 100c4-24 20-34 35-34s31 10 35 34z" fill="#0c6760" />
+          </svg>
+          <h3>Dr. Musa Ibrahim</h3>
+          <span>General surgeon</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="appointment" id="appointment">
+      <div>
+        <h2>Book an appointment</h2>
+        <p>Choose a department, pick a date and we will confirm your visit.</p>
+      </div>
+      <div class="card">
+        <div id="appointmentMessage" class="message hidden"></div>
+        <form id="appointmentForm" novalidate>
+          <div class="form-group">
+            <label for="apptDepartment">Department</label>
+            <select id="apptDepartment">
+              <option value="">Choose department</option>
+              <option>Cardiology</option>
+              <option>Pediatrics</option>
+              <option>Dental care</option>
+              <option>Laboratory</option>
+              <option>Maternity</option>
+            </select>
+            <small class="error" id="apptDepartmentError"></small>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="apptDate">Date</label>
+              <input type="date" id="apptDate" />
+              <small class="error" id="apptDateError"></small>
+            </div>
+            <div class="form-group">
+              <label for="apptTime">Time</label>
+              <input type="time" id="apptTime" />
+              <small class="error" id="apptTimeError"></small>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="apptNote">Reason for visit</label>
+            <textarea
+              id="apptNote"
+              rows="3"
+              placeholder="Tell us briefly what is wrong"
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-block">Book appointment</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-title"><h2>Contact us</h2></div>
+      <div class="grid contact-info">
+        <div class="card">
+          <div class="icon">&#128205;</div>
+          <h3>Address</h3>
+          <p>12 Health Avenue, Ibadan, Oyo State</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#128222;</div>
+          <h3>Phone</h3>
+          <p>+234 800 000 0000<br />Emergency: 112</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#9993;&#65039;</div>
+          <h3>Email</h3>
+          <p>care@carebridge.example</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 CareBridge Hospital. Made as a school project.</p>
+    </footer>
+
+    <script src="home.js"></script>
+  </body>
+</html>
