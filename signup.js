@@ -34,4 +34,42 @@ const signUp = () => {
     fullName.classList.remove("input-error");
     fullName.classList.add("input-success");
   }
+
+  let emailValue = email.value.trim();
+  let emailPattern = /^\S+@\S+\.\S+$/;
+
+  if (emailValue === "") {
+    emailError.textContent = "Email is required!";
+    email.classList.add("input-error");
+    email.classList.remove("input-success")
+  } else if (!emailPattern.test(emailValue)) {
+    emailError.textContent = "Enter a valid email address";
+    email.classList.add("input-error");
+    email.classList.remove("input-success");
+  } else {
+    emailError.textContent = "";
+    email.classList.add("input-success");
+    email.classList.remove("input-error");
+  }
+
+  let phoneValue = phone.value.trim();
+  let phonePattern = /^[0-9]+$/;
+
+  if (phoneValue === "") {
+    phoneError.textContent = "Phone Number is required!";
+    phone.classList.add("input-error");
+    phone.classList.remove("input-succes");
+  } else if (phonePattern.test(phoneValue)) {
+    phoneError.textContent = "Enter a valid phone number";
+    phone.classList.add("input-error");
+    phone.classList.remove("input-success");
+  } else if (phoneValue.length !== 11) {
+    phoneError.textContent = "Enter a valid phone number of 11 digits";
+    phone.classList.add("input-error");
+    phone.classList.remove("input-success");
+  } else {
+    phoneError.textContent = "";
+    phone.classList.add("input-success");
+    phone.classList.remove("input-error");
+  }
 };
