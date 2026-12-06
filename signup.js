@@ -48,8 +48,8 @@ const signUp = () => {
     email.classList.remove("input-success");
   } else {
     emailError.textContent = "";
-    email.classList.add("input-success");
     email.classList.remove("input-error");
+    email.classList.add("input-success");
   }
 
   let phoneValue = phone.value.trim();
@@ -58,18 +58,34 @@ const signUp = () => {
   if (phoneValue === "") {
     phoneError.textContent = "Phone Number is required!";
     phone.classList.add("input-error");
-    phone.classList.remove("input-succes");
-  } else if (phonePattern.test(phoneValue)) {
-    phoneError.textContent = "Enter a valid phone number";
+    phone.classList.remove("input-success");
+  } else if (!phonePattern.test(phoneValue)) {
+    phoneError.textContent =  "Phone number must contain digits only";
     phone.classList.add("input-error");
     phone.classList.remove("input-success");
   } else if (phoneValue.length !== 11) {
-    phoneError.textContent = "Enter a valid phone number of 11 digits";
+    phoneError.textContent = "Phone number must be 11 digits";
     phone.classList.add("input-error");
     phone.classList.remove("input-success");
   } else {
     phoneError.textContent = "";
-    phone.classList.add("input-success");
     phone.classList.remove("input-error");
+    phone.classList.add("input-success");
+  }
+
+  let dobValue = dob.value.trim()
+
+  if (dobValue === "") {
+    dobError.textContent = "Date of birth is required";
+    dob.classList.add("input-error");
+    dob.classList.remove("input-success");
+  } else if (new Date(dobValue) > new Date()) {
+    dobError.textContent = "Date of birth cannot be in the future";
+    dob.classList.add("input-error");
+    dob.classList.remove("input-success");
+  } else {
+    dobError.textContent = "";
+    dob.classList.remove("input-error");
+    dob.classList.add("input-success");
   }
 };
