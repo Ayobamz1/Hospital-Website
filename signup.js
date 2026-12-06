@@ -73,7 +73,7 @@ const signUp = () => {
     phone.classList.add("input-success");
   }
 
-  let dobValue = dob.value.trim()
+  let dobValue = dob.value
 
   if (dobValue === "") {
     dobError.textContent = "Date of birth is required";
