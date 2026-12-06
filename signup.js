@@ -10,11 +10,17 @@ let phoneError = document.getElementById("phoneError");
 let dob = document.getElementById("dob");
 let dobError = document.getElementById("dobError");
 
+let gender = document.getElementById("gender");
+let genderError = document.getElementById("genderError");
+
 let password = document.getElementById("password");
 let passwordError = document.getElementById("passwordError");
 
 let confirmPassword = document.getElementById("confirmPassword");
 let confirmPasswordError = document.getElementById("confirmPasswordError");
+
+let terms = document.getElementById("terms");
+let termsError = document.getElementById("termsError");
 
 let userInput = JSON.parse(localStorage.getItem("users")) || [];
 
@@ -41,7 +47,7 @@ const signUp = () => {
   if (emailValue === "") {
     emailError.textContent = "Email is required!";
     email.classList.add("input-error");
-    email.classList.remove("input-success")
+    email.classList.remove("input-success");
   } else if (!emailPattern.test(emailValue)) {
     emailError.textContent = "Enter a valid email address";
     email.classList.add("input-error");
@@ -60,7 +66,7 @@ const signUp = () => {
     phone.classList.add("input-error");
     phone.classList.remove("input-success");
   } else if (!phonePattern.test(phoneValue)) {
-    phoneError.textContent =  "Phone number must contain digits only";
+    phoneError.textContent = "Phone number must contain digits only";
     phone.classList.add("input-error");
     phone.classList.remove("input-success");
   } else if (phoneValue.length !== 11) {
@@ -73,7 +79,7 @@ const signUp = () => {
     phone.classList.add("input-success");
   }
 
-  let dobValue = dob.value
+  let dobValue = dob.value;
 
   if (dobValue === "") {
     dobError.textContent = "Date of birth is required";
@@ -88,4 +94,85 @@ const signUp = () => {
     dob.classList.remove("input-error");
     dob.classList.add("input-success");
   }
+
+  let genderValue = gender.value;
+
+  if (genderValue === "") {
+    genderError.textContent = "Please select your gender";
+    gender.classList.add("input-error");
+    gender.classList.remove("input-success");
+  } else {
+    genderError.textContent = "";
+    gender.classList.remove("input-error");
+    gender.classList.add("input-success");
+  }
+
+  let passwordValue = password.value;
+  let capitalPattern = /[A-Z]/;
+  let numberPattern = /[0-9]/;
+  
+  if (passwordValue === "") {
+    passwordError.textContent = "Password is required";
+    password.classList.add("input-error");
+    password.classList.remove("input-success");
+  } else if (passwordValue.length < 8) {
+    passwordError.textContent = "Password must be at least 8 characters";
+    password.classList.add("input-error");
+    password.classList.remove("input-success");
+  } else if (!capitalPattern.test(passwordValue)) {
+    passwordError.textContent = "Password must have at least one capital letter";
+        password.classList.add("input-error");
+    password.classList.remove("input-success");
+  } else if (!numberPattern.test(passwordValue)) {
+        passwordError.textContent = "Password must have at least one number";
+    password.classList.add("input-error");
+    password.classList.remove("input-success");
+  } else {
+    passwordError.textContent = "";
+        password.classList.remove("input-error");
+    password.classList.add("input-success");
+  }
+
+  let confirmPasswordValue = confirmPassword.value;
+
+  if (confirmPasswordValue === "") {
+    confirmPasswordError.textContent = "Please confirm your password";
+    confirmPassword.classList.add("input-error");
+    confirmPassword.classList.remove("input-success");
+  } else if (confirmPasswordValue !== passwordValue) {
+        confirmPasswordError.textContent = "Passwords do not match";
+    confirmPassword.classList.add("input-error");
+    confirmPassword.classList.remove("input-success");
+  } else {
+        confirmPasswordError.textContent = "";
+    confirmPassword.classList.remove("input-error");
+    confirmPassword.classList.add("input-success");
+  }
+
+
+    if (!terms.checked) {
+    termsError.textContent = "You must agree to the terms";
+  } else {
+    termsError.textContent = "";
+  }
+
+  setTimeout(() => {
+    fullNameError.textContent = "";
+    emailError.textContent = "";
+    phoneError.textContent = "";
+    dobError.textContent = "";
+    genderError.textContent = "";
+    passwordError.textContent = "";
+    confirmPasswordError.textContent = "";
+    termsError.textContent = "";
+
+    fullName.classList.remove("input-error");
+    email.classList.remove("input-error");
+    phone.classList.remove("input-error");
+    dob.classList.remove("input-error");
+    gender.classList.remove("input-error");
+    password.classList.remove("input-error");
+    confirmPassword.classList.remove("input-error");
+    terms.classList.remove("input-error");
+  }, 3000);
 };
