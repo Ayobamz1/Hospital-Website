@@ -2,7 +2,7 @@
 let currentUser = JSON.parse(localStorage.getItem("currentUser"));
 
 if (!currentUser) {
-  window.location.href = "signin.html";
+  window.location.href = "signup.html";
 }
 
 // ----- show the name -----

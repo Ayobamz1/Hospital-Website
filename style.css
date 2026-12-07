@@ -610,6 +610,9 @@ footer {
   .nav-links a:hover {
     background: var(--mint);
   }
+  .users-box, .user-item {
+    display: none;
+  }
 }
 @keyframes dropdown {
   from {
