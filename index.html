@@ -20,9 +20,7 @@
         </svg>
         CareBridge</a
       >
-      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
-        &#9776;
-      </button>
+      <button class="menu-btn" id="menuBtn" onclick="toggleMenu()" aria-label="Open menu">&#9776;</button>
       <ul class="nav-links" id="navLinks">
         <li><a href="#home">Home</a></li>
         <li><a href="#services">Services</a></li>
@@ -33,7 +31,7 @@
       <div class="nav-user">
         <div class="avatar" id="userAvatar">U</div>
         <span id="userName">Patient</span>
-        <button class="btn btn-outline" id="logoutBtn">Log out</button>
+        <button class="btn btn-outline" id="logoutBtn" onclick="logout()">Log out</button>
       </div>
     </header>
 
@@ -234,7 +232,7 @@
               placeholder="Tell us briefly what is wrong"
             ></textarea>
           </div>
-          <button type="submit" class="btn btn-block">Book appointment</button>
+          <button type="button" class="btn btn-block" onclick="bookAppointment()">Book appointment</button>
         </form>
       </div>
     </section>
@@ -264,6 +262,6 @@
       <p>&copy; 2026 CareBridge Hospital. Made as a school project.</p>
     </footer>
 
-    <script src="home.js"></script>
+    <script src="script.js".js"></script>
   </body>
 </html>
