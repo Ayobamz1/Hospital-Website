@@ -60,7 +60,6 @@ const signUp = () => {
 
   let emailValue = email.value.trim().toLowerCase();
   let emailPattern = /^\S+@\S+\.\S+$/;
-
   if (emailValue === "") {
     emailError.textContent = "Email is required!";
     email.classList.add("input-error");
